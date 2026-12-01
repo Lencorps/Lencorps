@@ -109,7 +109,7 @@ I welcome collaboration on open-source software, database-driven applications, s
 
 - GitHub: [@Lencorps](https://github.com/Lencorps)
 - LinkedIn: [Leonard Mwolo](https://www.linkedin.com/in/leonard-mwolo-982402387/)
-- Email: [lencorps@gmail.com](mailto:lencorps@gmail.com)
+- Email: [jewlisolutions@gmail.com](mailto:jewlisolutions@gmail.com)
 
 ---
 
