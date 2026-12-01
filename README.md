@@ -2,7 +2,7 @@
   <img src="./jewli-solutions-logo.png" alt="Jewli Solutions — official brand logo" width="210" />
 
   <h1>👋 Hello, I'm Leonard Lionel Mwolo</h1>
-  <h3>Director, Jewli Solutions | ICT &amp; Agribusiness | Software Development</h3>
+  <h3> Jewli Solutions | ICT &amp; Agribusiness | Software Development</h3>
   <p><b>Technology • Agriculture • Data • Innovation</b></p>
   <p>🇰🇪 Based in Kenya | @Lencorps</p>
 
