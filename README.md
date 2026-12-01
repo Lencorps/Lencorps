@@ -25,6 +25,7 @@ My goal is to build reliable, accessible, and sustainable digital solutions that
 
 - Associate Degree in Computer Science — University of the People (in progress)
 - Google Project Management Professional Certificate
+- QuickBooks Online Accountant Certification
 - Graphic design and digital branding
 - freeCodeCamp programming and responsive web design projects
 - Continuous learning in software engineering, AI, data analytics, and cloud computing
